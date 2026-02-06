@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>Play.Common</id>
+    <version>1.2.4</version>
+    <authors>Play.Common</authors>
+    <description>Package Description</description>
+    <repository type="git" commit="dcf0ef850031f4c441d40feb8f8116ba97f9d112" />
+    <dependencies>
+      <group targetFramework="net9.0">
+        <dependency id="MassTransit.RabbitMQ" version="8.5.5" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.AspNetCore.Authentication.JwtBearer" version="9.0.11" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.AspNetCore.Authentication.OpenIdConnect" version="9.0.11" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Extensions.Configuration.Abstractions" version="10.0.0" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Extensions.DependencyInjection" version="9.0.10" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Extensions.Options" version="9.0.10" exclude="Build,Analyzers" />
+        <dependency id="MongoDB.Driver" version="2.22.0" exclude="Build,Analyzers" />
+        <dependency id="Npgsql.OpenTelemetry" version="9.0.2" exclude="Build,Analyzers" />
+        <dependency id="OpenTelemetry.Exporter.OpenTelemetryProtocol" version="1.10.0" exclude="Build,Analyzers" />
+        <dependency id="OpenTelemetry.Extensions.Hosting" version="1.14.0" exclude="Build,Analyzers" />
+        <dependency id="OpenTelemetry.Instrumentation.AspNetCore" version="1.10.0" exclude="Build,Analyzers" />
+        <dependency id="OpenTelemetry.Instrumentation.EntityFrameworkCore" version="1.0.0-beta.14" exclude="Build,Analyzers" />
+        <dependency id="OpenTelemetry.Instrumentation.Http" version="1.10.0" exclude="Build,Analyzers" />
+        <dependency id="OpenTelemetry.Instrumentation.StackExchangeRedis" version="1.10.0-beta.1" exclude="Build,Analyzers" />
+        <dependency id="Serilog.AspNetCore" version="9.0.0" exclude="Build,Analyzers" />
+        <dependency id="Serilog.Sinks.Console" version="6.1.1" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="C:\git-repos\microservice\Play.Common\bin\Release\net9.0\Play.Common.dll" target="lib\net9.0\Play.Common.dll" />
+  </files>
+</package>

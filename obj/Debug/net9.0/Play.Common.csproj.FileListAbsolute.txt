@@ -1,0 +1,13 @@
+C:\git-repos\microservice\Play.Common\bin\Debug\net9.0\Play.Common.deps.json
+C:\git-repos\microservice\Play.Common\bin\Debug\net9.0\Play.Common.dll
+C:\git-repos\microservice\Play.Common\bin\Debug\net9.0\Play.Common.pdb
+C:\git-repos\microservice\Play.Common\obj\Debug\net9.0\Play.Common.csproj.AssemblyReference.cache
+C:\git-repos\microservice\Play.Common\obj\Debug\net9.0\Play.Common.GeneratedMSBuildEditorConfig.editorconfig
+C:\git-repos\microservice\Play.Common\obj\Debug\net9.0\Play.Common.AssemblyInfoInputs.cache
+C:\git-repos\microservice\Play.Common\obj\Debug\net9.0\Play.Common.AssemblyInfo.cs
+C:\git-repos\microservice\Play.Common\obj\Debug\net9.0\Play.Common.csproj.CoreCompileInputs.cache
+C:\git-repos\microservice\Play.Common\obj\Debug\net9.0\Play.Common.sourcelink.json
+C:\git-repos\microservice\Play.Common\obj\Debug\net9.0\Play.Common.dll
+C:\git-repos\microservice\Play.Common\obj\Debug\net9.0\refint\Play.Common.dll
+C:\git-repos\microservice\Play.Common\obj\Debug\net9.0\Play.Common.pdb
+C:\git-repos\microservice\Play.Common\obj\Debug\net9.0\ref\Play.Common.dll
