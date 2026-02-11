@@ -9,7 +9,7 @@ using System;
 using System.Reflection;
 namespace Play.Common.MassTransit
 {
-    public static class Extensions
+    public static partial class Extensions
     {
         public static IServiceCollection AddMassTransitWithRabbitMq(this IServiceCollection serviceCollection,
             Action<IRetryConfigurator> configureRetries = null)

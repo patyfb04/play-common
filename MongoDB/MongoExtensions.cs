@@ -12,7 +12,7 @@ using System;
 
 namespace Play.Common.Repositories
 {
-    public static class Extensions
+    public static partial class Extensions
     {
         public static IServiceCollection AddMongoDb(this IServiceCollection serviceCollection)
         {
@@ -54,7 +54,6 @@ namespace Play.Common.Repositories
 
             return serviceCollection;
         }
-
 
     }
 }
