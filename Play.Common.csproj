@@ -5,7 +5,7 @@
 
 		<!-- NuGet package metadata -->
 		<PackageId>Play.Common</PackageId>
-		<Version>1.3.1</Version>
+		<Version>1.3.2</Version>
 		<Authors>patyfb04</Authors>
 		<Company>PlayEconomy</Company>
 		<Description>Common utilities and shared components for Play microservices.</Description>

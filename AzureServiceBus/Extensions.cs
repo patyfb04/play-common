@@ -2,6 +2,7 @@
 using MassTransit;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
+using Microsoft.Extensions.Options;
 using Play.Common.Settings;
 using System;
 using System.Reflection;
@@ -31,10 +32,9 @@ namespace Play.Common.Messaging
               IServiceBusBusFactoryConfigurator cfg,
               Action<IRetryConfigurator> configureRetries)
         {
-            var configuration = context.GetRequiredService<IConfiguration>();
-            var serviceSettings = configuration.GetSection(nameof(ServiceSettings)).Get<ServiceSettings>();
-            var busSettings = configuration.GetSection(nameof(ServiceBusSettings)).Get<ServiceBusSettings>();
-            var massTransitSettings = configuration.GetSection(nameof(MassTransitSettings)).Get<MassTransitSettings>();
+            var serviceSettings = context.GetRequiredService<IOptions<ServiceSettings>>().Value;
+            var busSettings = context.GetRequiredService<IOptions<ServiceBusSettings>>().Value;
+            var massTransitSettings = context.GetRequiredService<IOptions<MassTransitSettings>>().Value;
 
             // Host
             cfg.Host(busSettings.FullyQualifiedNamespace, h =>
