@@ -5,7 +5,7 @@
 
 		<!-- NuGet package metadata -->
 		<PackageId>Play.Common</PackageId>
-		<Version>1.3.2</Version>
+		<Version>1.3.3</Version>
 		<Authors>patyfb04</Authors>
 		<Company>PlayEconomy</Company>
 		<Description>Common utilities and shared components for Play microservices.</Description>
@@ -24,6 +24,7 @@
 	<ItemGroup>
 		<PackageReference Include="Azure.Messaging.ServiceBus" Version="7.20.1" />
 		<PackageReference Include="MassTransit.Azure.ServiceBus.Core" Version="8.5.5" />
+		<PackageReference Include="MassTransit.EntityFrameworkCore" Version="9.0.1" />
 		<PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
 		<PackageReference Include="Azure.Identity" Version="1.17.1" />
 		<PackageReference Include="MassTransit.RabbitMQ" Version="8.5.5" />
@@ -33,7 +34,7 @@
 		<PackageReference Include="Microsoft.Extensions.Configuration.Abstractions" Version="10.0.0" />
 		<PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="9.0.10" />
 		<PackageReference Include="Microsoft.Extensions.Options" Version="9.0.10" />
-		<PackageReference Include="MongoDB.Driver" Version="2.22.0" />
+		<PackageReference Include="MongoDB.Driver" Version="3.5.2" />
 		<PackageReference Include="Serilog.AspNetCore" Version="9.0.0" />
 		<PackageReference Include="OpenTelemetry.Extensions.Hosting" Version="1.14.0" />
 		<PackageReference Include="OpenTelemetry.Exporter.OpenTelemetryProtocol" Version="1.10.0" />
